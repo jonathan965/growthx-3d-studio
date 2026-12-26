@@ -1,0 +1,542 @@
+[
+  {
+    "i": 0,
+    "texto": "Here's",
+    "ini": 0.0,
+    "fin": 0.26
+  },
+  {
+    "i": 1,
+    "texto": "the",
+    "ini": 0.26,
+    "fin": 0.38
+  },
+  {
+    "i": 2,
+    "texto": "mechanism",
+    "ini": 0.38,
+    "fin": 0.78
+  },
+  {
+    "i": 3,
+    "texto": "nobody",
+    "ini": 0.78,
+    "fin": 1.08
+  },
+  {
+    "i": 4,
+    "texto": "realizes.",
+    "ini": 1.08,
+    "fin": 1.64
+  },
+  {
+    "i": 5,
+    "texto": "Those",
+    "ini": 2.12,
+    "fin": 2.42
+  },
+  {
+    "i": 6,
+    "texto": "signs",
+    "ini": 2.42,
+    "fin": 2.72
+  },
+  {
+    "i": 7,
+    "texto": "don't",
+    "ini": 2.72,
+    "fin": 3.04
+  },
+  {
+    "i": 8,
+    "texto": "appear",
+    "ini": 3.04,
+    "fin": 3.32
+  },
+  {
+    "i": 9,
+    "texto": "when",
+    "ini": 3.32,
+    "fin": 3.52
+  },
+  {
+    "i": 10,
+    "texto": "you're",
+    "ini": 3.52,
+    "fin": 3.68
+  },
+  {
+    "i": 11,
+    "texto": "lazy.",
+    "ini": 3.68,
+    "fin": 3.98
+  },
+  {
+    "i": 12,
+    "texto": "They",
+    "ini": 4.46,
+    "fin": 4.62
+  },
+  {
+    "i": 13,
+    "texto": "appear",
+    "ini": 4.62,
+    "fin": 4.94
+  },
+  {
+    "i": 14,
+    "texto": "the",
+    "ini": 4.94,
+    "fin": 5.08
+  },
+  {
+    "i": 15,
+    "texto": "exact",
+    "ini": 5.08,
+    "fin": 5.5
+  },
+  {
+    "i": 16,
+    "texto": "moment",
+    "ini": 5.5,
+    "fin": 5.9
+  },
+  {
+    "i": 17,
+    "texto": "you",
+    "ini": 5.9,
+    "fin": 6.1
+  },
+  {
+    "i": 18,
+    "texto": "negotiate",
+    "ini": 6.1,
+    "fin": 6.58
+  },
+  {
+    "i": 19,
+    "texto": "with",
+    "ini": 6.58,
+    "fin": 6.78
+  },
+  {
+    "i": 20,
+    "texto": "yourself.",
+    "ini": 6.78,
+    "fin": 7.2
+  },
+  {
+    "i": 21,
+    "texto": "Every",
+    "ini": 7.72,
+    "fin": 7.94
+  },
+  {
+    "i": 22,
+    "texto": "time",
+    "ini": 7.94,
+    "fin": 8.18
+  },
+  {
+    "i": 23,
+    "texto": "you",
+    "ini": 8.18,
+    "fin": 8.36
+  },
+  {
+    "i": 24,
+    "texto": "say",
+    "ini": 8.36,
+    "fin": 8.52
+  },
+  {
+    "i": 25,
+    "texto": "tomorrow,",
+    "ini": 8.52,
+    "fin": 9.02
+  },
+  {
+    "i": 26,
+    "texto": "every",
+    "ini": 9.48,
+    "fin": 9.74
+  },
+  {
+    "i": 27,
+    "texto": "time",
+    "ini": 9.74,
+    "fin": 10.02
+  },
+  {
+    "i": 28,
+    "texto": "you",
+    "ini": 10.02,
+    "fin": 10.16
+  },
+  {
+    "i": 29,
+    "texto": "wait",
+    "ini": 10.16,
+    "fin": 10.36
+  },
+  {
+    "i": 30,
+    "texto": "to",
+    "ini": 10.36,
+    "fin": 10.52
+  },
+  {
+    "i": 31,
+    "texto": "feel",
+    "ini": 10.52,
+    "fin": 10.7
+  },
+  {
+    "i": 32,
+    "texto": "confident,",
+    "ini": 10.7,
+    "fin": 11.2
+  },
+  {
+    "i": 33,
+    "texto": "every",
+    "ini": 11.56,
+    "fin": 11.8
+  },
+  {
+    "i": 34,
+    "texto": "time",
+    "ini": 11.8,
+    "fin": 12.06
+  },
+  {
+    "i": 35,
+    "texto": "you",
+    "ini": 12.06,
+    "fin": 12.2
+  },
+  {
+    "i": 36,
+    "texto": "trade",
+    "ini": 12.2,
+    "fin": 12.48
+  },
+  {
+    "i": 37,
+    "texto": "10",
+    "ini": 12.48,
+    "fin": 12.8
+  },
+  {
+    "i": 38,
+    "texto": "real",
+    "ini": 12.8,
+    "fin": 13.1
+  },
+  {
+    "i": 39,
+    "texto": "minutes",
+    "ini": 13.1,
+    "fin": 13.48
+  },
+  {
+    "i": 40,
+    "texto": "for",
+    "ini": 13.48,
+    "fin": 13.72
+  },
+  {
+    "i": 41,
+    "texto": "a",
+    "ini": 13.72,
+    "fin": 13.88
+  },
+  {
+    "i": 42,
+    "texto": "comfortable",
+    "ini": 13.88,
+    "fin": 14.18
+  },
+  {
+    "i": 43,
+    "texto": "excuse,",
+    "ini": 14.18,
+    "fin": 14.78
+  },
+  {
+    "i": 44,
+    "texto": "the",
+    "ini": 15.26,
+    "fin": 15.4
+  },
+  {
+    "i": 45,
+    "texto": "sign",
+    "ini": 15.4,
+    "fin": 15.68
+  },
+  {
+    "i": 46,
+    "texto": "gets",
+    "ini": 15.68,
+    "fin": 15.94
+  },
+  {
+    "i": 47,
+    "texto": "brighter.",
+    "ini": 15.94,
+    "fin": 16.3
+  },
+  {
+    "i": 48,
+    "texto": "It",
+    "ini": 16.8,
+    "fin": 16.92
+  },
+  {
+    "i": 49,
+    "texto": "doesn't",
+    "ini": 16.92,
+    "fin": 17.2
+  },
+  {
+    "i": 50,
+    "texto": "disappear",
+    "ini": 17.2,
+    "fin": 17.56
+  },
+  {
+    "i": 51,
+    "texto": "when",
+    "ini": 17.56,
+    "fin": 17.82
+  },
+  {
+    "i": 52,
+    "texto": "you",
+    "ini": 17.82,
+    "fin": 17.9
+  },
+  {
+    "i": 53,
+    "texto": "become",
+    "ini": 17.9,
+    "fin": 18.18
+  },
+  {
+    "i": 54,
+    "texto": "fearless",
+    "ini": 18.18,
+    "fin": 18.6
+  },
+  {
+    "i": 55,
+    "texto": "or",
+    "ini": 18.9,
+    "fin": 19.2
+  },
+  {
+    "i": 56,
+    "texto": "rich",
+    "ini": 19.2,
+    "fin": 19.5
+  },
+  {
+    "i": 57,
+    "texto": "or",
+    "ini": 19.5,
+    "fin": 20.0
+  },
+  {
+    "i": 58,
+    "texto": "suddenly",
+    "ini": 20.0,
+    "fin": 20.38
+  },
+  {
+    "i": 59,
+    "texto": "motivated.",
+    "ini": 20.38,
+    "fin": 20.94
+  },
+  {
+    "i": 60,
+    "texto": "It",
+    "ini": 21.38,
+    "fin": 21.54
+  },
+  {
+    "i": 61,
+    "texto": "vanishes",
+    "ini": 21.54,
+    "fin": 21.96
+  },
+  {
+    "i": 62,
+    "texto": "the",
+    "ini": 21.96,
+    "fin": 22.2
+  },
+  {
+    "i": 63,
+    "texto": "exact",
+    "ini": 22.2,
+    "fin": 22.64
+  },
+  {
+    "i": 64,
+    "texto": "second",
+    "ini": 22.64,
+    "fin": 23.04
+  },
+  {
+    "i": 65,
+    "texto": "you",
+    "ini": 23.04,
+    "fin": 23.26
+  },
+  {
+    "i": 66,
+    "texto": "start",
+    "ini": 23.26,
+    "fin": 23.5
+  },
+  {
+    "i": 67,
+    "texto": "moving",
+    "ini": 23.5,
+    "fin": 23.86
+  },
+  {
+    "i": 68,
+    "texto": "while",
+    "ini": 23.86,
+    "fin": 24.1
+  },
+  {
+    "i": 69,
+    "texto": "you",
+    "ini": 24.1,
+    "fin": 24.24
+  },
+  {
+    "i": 70,
+    "texto": "still",
+    "ini": 24.24,
+    "fin": 24.5
+  },
+  {
+    "i": 71,
+    "texto": "feel",
+    "ini": 24.5,
+    "fin": 24.78
+  },
+  {
+    "i": 72,
+    "texto": "ugly,",
+    "ini": 24.78,
+    "fin": 25.18
+  },
+  {
+    "i": 73,
+    "texto": "tired,",
+    "ini": 25.56,
+    "fin": 25.96
+  },
+  {
+    "i": 74,
+    "texto": "and",
+    "ini": 26.34,
+    "fin": 26.36
+  },
+  {
+    "i": 75,
+    "texto": "unready.",
+    "ini": 26.36,
+    "fin": 26.82
+  },
+  {
+    "i": 76,
+    "texto": "10",
+    "ini": 27.26,
+    "fin": 27.6
+  },
+  {
+    "i": 77,
+    "texto": "honest",
+    "ini": 27.6,
+    "fin": 27.98
+  },
+  {
+    "i": 78,
+    "texto": "minutes",
+    "ini": 27.98,
+    "fin": 28.28
+  },
+  {
+    "i": 79,
+    "texto": "today",
+    "ini": 28.28,
+    "fin": 28.74
+  },
+  {
+    "i": 80,
+    "texto": "beats",
+    "ini": 28.74,
+    "fin": 29.16
+  },
+  {
+    "i": 81,
+    "texto": "a",
+    "ini": 29.16,
+    "fin": 29.36
+  },
+  {
+    "i": 82,
+    "texto": "flawless",
+    "ini": 29.36,
+    "fin": 29.74
+  },
+  {
+    "i": 83,
+    "texto": "plan",
+    "ini": 29.74,
+    "fin": 30.16
+  },
+  {
+    "i": 84,
+    "texto": "you",
+    "ini": 30.16,
+    "fin": 30.36
+  },
+  {
+    "i": 85,
+    "texto": "keep",
+    "ini": 30.36,
+    "fin": 30.62
+  },
+  {
+    "i": 86,
+    "texto": "postponing",
+    "ini": 30.62,
+    "fin": 31.2
+  },
+  {
+    "i": 87,
+    "texto": "until",
+    "ini": 31.2,
+    "fin": 31.52
+  },
+  {
+    "i": 88,
+    "texto": "next",
+    "ini": 31.52,
+    "fin": 31.82
+  },
+  {
+    "i": 89,
+    "texto": "month.",
+    "ini": 31.82,
+    "fin": 32.24
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "chapter": "cap01",
+    "t0": 0.0,
+    "t1": 36.22,
+    "duration": 36.22,
+    "words": 101
+  },
+  {
+    "chapter": "cap02",
+    "t0": 36.22,
+    "t1": 75.14,
+    "duration": 38.92,
+    "words": 98
+  },
+  {
+    "chapter": "cap03",
+    "t0": 75.14,
+    "t1": 108.92,
+    "duration": 33.78,
+    "words": 103
+  },
+  {
+    "chapter": "cap04",
+    "t0": 108.92,
+    "t1": 141.52,
+    "duration": 32.6,
+    "words": 90
+  },
+  {
+    "chapter": "cap05",
+    "t0": 141.52,
+    "t1": 192.28,
+    "duration": 50.76,
+    "words": 156
+  }
+]

@@ -15,3 +15,6 @@ __pycache__/
 .DS_Store
 examples/*/motor
 episodes/*/motor
+episodes/*/cap*/motor
+episodes/*/cap*/piezas
+episodes/*/cap*/platos

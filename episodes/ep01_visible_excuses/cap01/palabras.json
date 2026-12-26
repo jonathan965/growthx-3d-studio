@@ -1,0 +1,608 @@
+[
+  {
+    "i": 0,
+    "texto": "You",
+    "ini": 0.0,
+    "fin": 0.16
+  },
+  {
+    "i": 1,
+    "texto": "wake",
+    "ini": 0.16,
+    "fin": 0.36
+  },
+  {
+    "i": 2,
+    "texto": "up",
+    "ini": 0.36,
+    "fin": 0.62
+  },
+  {
+    "i": 3,
+    "texto": "on",
+    "ini": 0.62,
+    "fin": 0.88
+  },
+  {
+    "i": 4,
+    "texto": "a",
+    "ini": 0.88,
+    "fin": 1.04
+  },
+  {
+    "i": 5,
+    "texto": "Tuesday",
+    "ini": 1.04,
+    "fin": 1.22
+  },
+  {
+    "i": 6,
+    "texto": "morning,",
+    "ini": 1.22,
+    "fin": 1.74
+  },
+  {
+    "i": 7,
+    "texto": "walk",
+    "ini": 2.24,
+    "fin": 2.46
+  },
+  {
+    "i": 8,
+    "texto": "into",
+    "ini": 2.46,
+    "fin": 2.7
+  },
+  {
+    "i": 9,
+    "texto": "the",
+    "ini": 2.7,
+    "fin": 2.9
+  },
+  {
+    "i": 10,
+    "texto": "bathroom",
+    "ini": 2.9,
+    "fin": 3.16
+  },
+  {
+    "i": 11,
+    "texto": "mirror",
+    "ini": 3.16,
+    "fin": 3.54
+  },
+  {
+    "i": 12,
+    "texto": "and",
+    "ini": 3.54,
+    "fin": 4.16
+  },
+  {
+    "i": 13,
+    "texto": "freeze.",
+    "ini": 4.16,
+    "fin": 4.54
+  },
+  {
+    "i": 14,
+    "texto": "Floating",
+    "ini": 5.24,
+    "fin": 5.52
+  },
+  {
+    "i": 15,
+    "texto": "two",
+    "ini": 5.52,
+    "fin": 5.8
+  },
+  {
+    "i": 16,
+    "texto": "feet",
+    "ini": 5.8,
+    "fin": 6.02
+  },
+  {
+    "i": 17,
+    "texto": "above",
+    "ini": 6.02,
+    "fin": 6.22
+  },
+  {
+    "i": 18,
+    "texto": "your",
+    "ini": 6.22,
+    "fin": 6.44
+  },
+  {
+    "i": 19,
+    "texto": "head",
+    "ini": 6.44,
+    "fin": 6.78
+  },
+  {
+    "i": 20,
+    "texto": "in",
+    "ini": 6.78,
+    "fin": 7.06
+  },
+  {
+    "i": 21,
+    "texto": "glowing",
+    "ini": 7.06,
+    "fin": 7.4
+  },
+  {
+    "i": 22,
+    "texto": "red",
+    "ini": 7.4,
+    "fin": 7.68
+  },
+  {
+    "i": 23,
+    "texto": "letters",
+    "ini": 7.68,
+    "fin": 8.06
+  },
+  {
+    "i": 24,
+    "texto": "are",
+    "ini": 8.06,
+    "fin": 8.52
+  },
+  {
+    "i": 25,
+    "texto": "three",
+    "ini": 8.52,
+    "fin": 8.86
+  },
+  {
+    "i": 26,
+    "texto": "words.",
+    "ini": 8.86,
+    "fin": 9.28
+  },
+  {
+    "i": 27,
+    "texto": "I'll",
+    "ini": 9.76,
+    "fin": 9.94
+  },
+  {
+    "i": 28,
+    "texto": "start",
+    "ini": 9.94,
+    "fin": 10.18
+  },
+  {
+    "i": 29,
+    "texto": "Monday.",
+    "ini": 10.18,
+    "fin": 10.52
+  },
+  {
+    "i": 30,
+    "texto": "You",
+    "ini": 11.06,
+    "fin": 11.22
+  },
+  {
+    "i": 31,
+    "texto": "swipe",
+    "ini": 11.22,
+    "fin": 11.46
+  },
+  {
+    "i": 32,
+    "texto": "at",
+    "ini": 11.46,
+    "fin": 11.68
+  },
+  {
+    "i": 33,
+    "texto": "the",
+    "ini": 11.68,
+    "fin": 11.82
+  },
+  {
+    "i": 34,
+    "texto": "air,",
+    "ini": 11.82,
+    "fin": 12.04
+  },
+  {
+    "i": 35,
+    "texto": "nothing",
+    "ini": 12.44,
+    "fin": 12.62
+  },
+  {
+    "i": 36,
+    "texto": "happens.",
+    "ini": 12.62,
+    "fin": 13.06
+  },
+  {
+    "i": 37,
+    "texto": "You",
+    "ini": 13.62,
+    "fin": 13.8
+  },
+  {
+    "i": 38,
+    "texto": "throw",
+    "ini": 13.8,
+    "fin": 14.04
+  },
+  {
+    "i": 39,
+    "texto": "on",
+    "ini": 14.04,
+    "fin": 14.26
+  },
+  {
+    "i": 40,
+    "texto": "a",
+    "ini": 14.26,
+    "fin": 14.36
+  },
+  {
+    "i": 41,
+    "texto": "hat.",
+    "ini": 14.36,
+    "fin": 14.56
+  },
+  {
+    "i": 42,
+    "texto": "The",
+    "ini": 14.96,
+    "fin": 15.02
+  },
+  {
+    "i": 43,
+    "texto": "sign",
+    "ini": 15.02,
+    "fin": 15.36
+  },
+  {
+    "i": 44,
+    "texto": "glows",
+    "ini": 15.36,
+    "fin": 15.66
+  },
+  {
+    "i": 45,
+    "texto": "straight",
+    "ini": 15.66,
+    "fin": 16.04
+  },
+  {
+    "i": 46,
+    "texto": "through",
+    "ini": 16.04,
+    "fin": 16.3
+  },
+  {
+    "i": 47,
+    "texto": "the",
+    "ini": 16.3,
+    "fin": 16.44
+  },
+  {
+    "i": 48,
+    "texto": "fabric.",
+    "ini": 16.44,
+    "fin": 16.82
+  },
+  {
+    "i": 49,
+    "texto": "Then",
+    "ini": 17.16,
+    "fin": 17.46
+  },
+  {
+    "i": 50,
+    "texto": "you",
+    "ini": 17.46,
+    "fin": 17.6
+  },
+  {
+    "i": 51,
+    "texto": "step",
+    "ini": 17.6,
+    "fin": 17.8
+  },
+  {
+    "i": 52,
+    "texto": "outside",
+    "ini": 17.8,
+    "fin": 18.22
+  },
+  {
+    "i": 53,
+    "texto": "onto",
+    "ini": 18.22,
+    "fin": 18.46
+  },
+  {
+    "i": 54,
+    "texto": "the",
+    "ini": 18.46,
+    "fin": 18.66
+  },
+  {
+    "i": 55,
+    "texto": "main",
+    "ini": 18.66,
+    "fin": 18.82
+  },
+  {
+    "i": 56,
+    "texto": "street",
+    "ini": 18.82,
+    "fin": 19.16
+  },
+  {
+    "i": 57,
+    "texto": "and",
+    "ini": 19.16,
+    "fin": 19.7
+  },
+  {
+    "i": 58,
+    "texto": "your",
+    "ini": 19.7,
+    "fin": 19.86
+  },
+  {
+    "i": 59,
+    "texto": "jaw",
+    "ini": 19.86,
+    "fin": 20.18
+  },
+  {
+    "i": 60,
+    "texto": "drops.",
+    "ini": 20.18,
+    "fin": 20.62
+  },
+  {
+    "i": 61,
+    "texto": "It's",
+    "ini": 21.1,
+    "fin": 21.36
+  },
+  {
+    "i": 62,
+    "texto": "not",
+    "ini": 21.36,
+    "fin": 21.5
+  },
+  {
+    "i": 63,
+    "texto": "just",
+    "ini": 21.5,
+    "fin": 21.72
+  },
+  {
+    "i": 64,
+    "texto": "you.",
+    "ini": 21.72,
+    "fin": 22.04
+  },
+  {
+    "i": 65,
+    "texto": "Above",
+    "ini": 22.46,
+    "fin": 22.66
+  },
+  {
+    "i": 66,
+    "texto": "every",
+    "ini": 22.66,
+    "fin": 23.14
+  },
+  {
+    "i": 67,
+    "texto": "single",
+    "ini": 23.14,
+    "fin": 23.42
+  },
+  {
+    "i": 68,
+    "texto": "person",
+    "ini": 23.42,
+    "fin": 23.82
+  },
+  {
+    "i": 69,
+    "texto": "walking",
+    "ini": 23.82,
+    "fin": 24.2
+  },
+  {
+    "i": 70,
+    "texto": "past",
+    "ini": 24.2,
+    "fin": 24.74
+  },
+  {
+    "i": 71,
+    "texto": "is",
+    "ini": 24.74,
+    "fin": 25.04
+  },
+  {
+    "i": 72,
+    "texto": "a",
+    "ini": 25.04,
+    "fin": 25.18
+  },
+  {
+    "i": 73,
+    "texto": "glowing",
+    "ini": 25.18,
+    "fin": 25.48
+  },
+  {
+    "i": 74,
+    "texto": "red",
+    "ini": 25.48,
+    "fin": 25.84
+  },
+  {
+    "i": 75,
+    "texto": "plaque.",
+    "ini": 25.84,
+    "fin": 26.22
+  },
+  {
+    "i": 76,
+    "texto": "Too",
+    "ini": 26.6,
+    "fin": 26.92
+  },
+  {
+    "i": 77,
+    "texto": "tired,",
+    "ini": 26.92,
+    "fin": 27.28
+  },
+  {
+    "i": 78,
+    "texto": "no",
+    "ini": 27.86,
+    "fin": 28.0
+  },
+  {
+    "i": 79,
+    "texto": "time,",
+    "ini": 28.0,
+    "fin": 28.32
+  },
+  {
+    "i": 80,
+    "texto": "waiting",
+    "ini": 28.78,
+    "fin": 29.06
+  },
+  {
+    "i": 81,
+    "texto": "for",
+    "ini": 29.06,
+    "fin": 29.3
+  },
+  {
+    "i": 82,
+    "texto": "a",
+    "ini": 29.3,
+    "fin": 29.5
+  },
+  {
+    "i": 83,
+    "texto": "sign.",
+    "ini": 29.5,
+    "fin": 29.7
+  },
+  {
+    "i": 84,
+    "texto": "Not",
+    "ini": 30.24,
+    "fin": 30.44
+  },
+  {
+    "i": 85,
+    "texto": "ready",
+    "ini": 30.44,
+    "fin": 30.68
+  },
+  {
+    "i": 86,
+    "texto": "yet.",
+    "ini": 30.68,
+    "fin": 30.96
+  },
+  {
+    "i": 87,
+    "texto": "Every",
+    "ini": 31.3,
+    "fin": 31.56
+  },
+  {
+    "i": 88,
+    "texto": "quiet",
+    "ini": 31.56,
+    "fin": 31.92
+  },
+  {
+    "i": 89,
+    "texto": "lie",
+    "ini": 31.92,
+    "fin": 32.26
+  },
+  {
+    "i": 90,
+    "texto": "your",
+    "ini": 32.26,
+    "fin": 32.48
+  },
+  {
+    "i": 91,
+    "texto": "city",
+    "ini": 32.48,
+    "fin": 32.76
+  },
+  {
+    "i": 92,
+    "texto": "has",
+    "ini": 32.76,
+    "fin": 32.92
+  },
+  {
+    "i": 93,
+    "texto": "been",
+    "ini": 32.92,
+    "fin": 33.06
+  },
+  {
+    "i": 94,
+    "texto": "whispering",
+    "ini": 33.06,
+    "fin": 33.44
+  },
+  {
+    "i": 95,
+    "texto": "in",
+    "ini": 33.44,
+    "fin": 33.66
+  },
+  {
+    "i": 96,
+    "texto": "private",
+    "ini": 33.66,
+    "fin": 34.02
+  },
+  {
+    "i": 97,
+    "texto": "just",
+    "ini": 34.02,
+    "fin": 34.5
+  },
+  {
+    "i": 98,
+    "texto": "went",
+    "ini": 34.5,
+    "fin": 34.78
+  },
+  {
+    "i": 99,
+    "texto": "public",
+    "ini": 34.78,
+    "fin": 35.2
+  },
+  {
+    "i": 100,
+    "texto": "overnight.",
+    "ini": 35.2,
+    "fin": 35.84
+  }
+]

@@ -1,0 +1,620 @@
+[
+  {
+    "i": 0,
+    "texto": "That's",
+    "ini": 0.0,
+    "fin": 0.34
+  },
+  {
+    "i": 1,
+    "texto": "when",
+    "ini": 0.34,
+    "fin": 0.44
+  },
+  {
+    "i": 2,
+    "texto": "you",
+    "ini": 0.44,
+    "fin": 0.58
+  },
+  {
+    "i": 3,
+    "texto": "notice",
+    "ini": 0.58,
+    "fin": 0.86
+  },
+  {
+    "i": 4,
+    "texto": "him.",
+    "ini": 0.86,
+    "fin": 1.12
+  },
+  {
+    "i": 5,
+    "texto": "Walking",
+    "ini": 1.6,
+    "fin": 1.8
+  },
+  {
+    "i": 6,
+    "texto": "calmly",
+    "ini": 1.8,
+    "fin": 2.3
+  },
+  {
+    "i": 7,
+    "texto": "down",
+    "ini": 2.3,
+    "fin": 2.56
+  },
+  {
+    "i": 8,
+    "texto": "the",
+    "ini": 2.56,
+    "fin": 2.7
+  },
+  {
+    "i": 9,
+    "texto": "center",
+    "ini": 2.7,
+    "fin": 3.0
+  },
+  {
+    "i": 10,
+    "texto": "of",
+    "ini": 3.0,
+    "fin": 3.18
+  },
+  {
+    "i": 11,
+    "texto": "the",
+    "ini": 3.18,
+    "fin": 3.32
+  },
+  {
+    "i": 12,
+    "texto": "sunlit",
+    "ini": 3.32,
+    "fin": 3.74
+  },
+  {
+    "i": 13,
+    "texto": "marble",
+    "ini": 3.74,
+    "fin": 4.04
+  },
+  {
+    "i": 14,
+    "texto": "hall",
+    "ini": 4.04,
+    "fin": 4.48
+  },
+  {
+    "i": 15,
+    "texto": "is",
+    "ini": 4.48,
+    "fin": 5.04
+  },
+  {
+    "i": 16,
+    "texto": "one",
+    "ini": 5.04,
+    "fin": 5.32
+  },
+  {
+    "i": 17,
+    "texto": "man",
+    "ini": 5.32,
+    "fin": 5.58
+  },
+  {
+    "i": 18,
+    "texto": "in",
+    "ini": 5.58,
+    "fin": 5.86
+  },
+  {
+    "i": 19,
+    "texto": "a",
+    "ini": 5.86,
+    "fin": 6.02
+  },
+  {
+    "i": 20,
+    "texto": "faded",
+    "ini": 6.02,
+    "fin": 6.3
+  },
+  {
+    "i": 21,
+    "texto": "orange",
+    "ini": 6.3,
+    "fin": 6.66
+  },
+  {
+    "i": 22,
+    "texto": "beanie",
+    "ini": 6.66,
+    "fin": 7.1
+  },
+  {
+    "i": 23,
+    "texto": "and",
+    "ini": 7.1,
+    "fin": 7.46
+  },
+  {
+    "i": 24,
+    "texto": "a",
+    "ini": 7.46,
+    "fin": 7.6
+  },
+  {
+    "i": 25,
+    "texto": "blue",
+    "ini": 7.6,
+    "fin": 7.82
+  },
+  {
+    "i": 26,
+    "texto": "hoodie.",
+    "ini": 7.82,
+    "fin": 8.12
+  },
+  {
+    "i": 27,
+    "texto": "Everyone",
+    "ini": 8.12,
+    "fin": 8.86
+  },
+  {
+    "i": 28,
+    "texto": "stops",
+    "ini": 8.86,
+    "fin": 9.24
+  },
+  {
+    "i": 29,
+    "texto": "talking.",
+    "ini": 9.24,
+    "fin": 9.7
+  },
+  {
+    "i": 30,
+    "texto": "They",
+    "ini": 10.22,
+    "fin": 10.34
+  },
+  {
+    "i": 31,
+    "texto": "stare",
+    "ini": 10.34,
+    "fin": 10.64
+  },
+  {
+    "i": 32,
+    "texto": "upward,",
+    "ini": 10.64,
+    "fin": 11.02
+  },
+  {
+    "i": 33,
+    "texto": "waiting",
+    "ini": 11.44,
+    "fin": 11.82
+  },
+  {
+    "i": 34,
+    "texto": "for",
+    "ini": 11.82,
+    "fin": 12.06
+  },
+  {
+    "i": 35,
+    "texto": "the",
+    "ini": 12.06,
+    "fin": 12.16
+  },
+  {
+    "i": 36,
+    "texto": "red",
+    "ini": 12.16,
+    "fin": 12.4
+  },
+  {
+    "i": 37,
+    "texto": "glow.",
+    "ini": 12.4,
+    "fin": 12.72
+  },
+  {
+    "i": 38,
+    "texto": "There's",
+    "ini": 13.18,
+    "fin": 13.44
+  },
+  {
+    "i": 39,
+    "texto": "nothing,",
+    "ini": 13.44,
+    "fin": 13.7
+  },
+  {
+    "i": 40,
+    "texto": "not",
+    "ini": 14.2,
+    "fin": 14.38
+  },
+  {
+    "i": 41,
+    "texto": "a",
+    "ini": 14.38,
+    "fin": 14.52
+  },
+  {
+    "i": 42,
+    "texto": "single",
+    "ini": 14.52,
+    "fin": 14.78
+  },
+  {
+    "i": 43,
+    "texto": "word,",
+    "ini": 14.78,
+    "fin": 15.16
+  },
+  {
+    "i": 44,
+    "texto": "not",
+    "ini": 15.64,
+    "fin": 15.8
+  },
+  {
+    "i": 45,
+    "texto": "even",
+    "ini": 15.8,
+    "fin": 16.0
+  },
+  {
+    "i": 46,
+    "texto": "a",
+    "ini": 16.0,
+    "fin": 16.16
+  },
+  {
+    "i": 47,
+    "texto": "flicker.",
+    "ini": 16.16,
+    "fin": 16.56
+  },
+  {
+    "i": 48,
+    "texto": "You",
+    "ini": 16.86,
+    "fin": 17.06
+  },
+  {
+    "i": 49,
+    "texto": "run",
+    "ini": 17.06,
+    "fin": 17.22
+  },
+  {
+    "i": 50,
+    "texto": "after",
+    "ini": 17.22,
+    "fin": 17.56
+  },
+  {
+    "i": 51,
+    "texto": "him,",
+    "ini": 17.56,
+    "fin": 17.82
+  },
+  {
+    "i": 52,
+    "texto": "heart",
+    "ini": 18.12,
+    "fin": 18.36
+  },
+  {
+    "i": 53,
+    "texto": "hammering,",
+    "ini": 18.36,
+    "fin": 18.92
+  },
+  {
+    "i": 54,
+    "texto": "and",
+    "ini": 19.08,
+    "fin": 19.16
+  },
+  {
+    "i": 55,
+    "texto": "block",
+    "ini": 19.16,
+    "fin": 19.4
+  },
+  {
+    "i": 56,
+    "texto": "his",
+    "ini": 19.4,
+    "fin": 19.68
+  },
+  {
+    "i": 57,
+    "texto": "path.",
+    "ini": 19.68,
+    "fin": 19.98
+  },
+  {
+    "i": 58,
+    "texto": "How",
+    "ini": 20.46,
+    "fin": 20.62
+  },
+  {
+    "i": 59,
+    "texto": "did",
+    "ini": 20.62,
+    "fin": 20.74
+  },
+  {
+    "i": 60,
+    "texto": "you",
+    "ini": 20.74,
+    "fin": 20.86
+  },
+  {
+    "i": 61,
+    "texto": "turn",
+    "ini": 20.86,
+    "fin": 21.06
+  },
+  {
+    "i": 62,
+    "texto": "it",
+    "ini": 21.06,
+    "fin": 21.2
+  },
+  {
+    "i": 63,
+    "texto": "off?",
+    "ini": 21.2,
+    "fin": 21.4
+  },
+  {
+    "i": 64,
+    "texto": "You",
+    "ini": 21.84,
+    "fin": 21.96
+  },
+  {
+    "i": 65,
+    "texto": "ask,",
+    "ini": 21.96,
+    "fin": 22.28
+  },
+  {
+    "i": 66,
+    "texto": "what",
+    "ini": 22.68,
+    "fin": 22.86
+  },
+  {
+    "i": 67,
+    "texto": "app",
+    "ini": 22.86,
+    "fin": 23.14
+  },
+  {
+    "i": 68,
+    "texto": "did",
+    "ini": 23.14,
+    "fin": 23.28
+  },
+  {
+    "i": 69,
+    "texto": "you",
+    "ini": 23.28,
+    "fin": 23.42
+  },
+  {
+    "i": 70,
+    "texto": "delete?",
+    "ini": 23.42,
+    "fin": 23.68
+  },
+  {
+    "i": 71,
+    "texto": "What",
+    "ini": 24.08,
+    "fin": 24.2
+  },
+  {
+    "i": 72,
+    "texto": "expensive",
+    "ini": 24.2,
+    "fin": 24.64
+  },
+  {
+    "i": 73,
+    "texto": "seminar",
+    "ini": 24.64,
+    "fin": 25.14
+  },
+  {
+    "i": 74,
+    "texto": "did",
+    "ini": 25.14,
+    "fin": 25.38
+  },
+  {
+    "i": 75,
+    "texto": "you",
+    "ini": 25.38,
+    "fin": 25.5
+  },
+  {
+    "i": 76,
+    "texto": "buy?",
+    "ini": 25.5,
+    "fin": 25.72
+  },
+  {
+    "i": 77,
+    "texto": "He",
+    "ini": 26.2,
+    "fin": 26.34
+  },
+  {
+    "i": 78,
+    "texto": "looks",
+    "ini": 26.34,
+    "fin": 26.52
+  },
+  {
+    "i": 79,
+    "texto": "at",
+    "ini": 26.52,
+    "fin": 26.7
+  },
+  {
+    "i": 80,
+    "texto": "you",
+    "ini": 26.7,
+    "fin": 26.8
+  },
+  {
+    "i": 81,
+    "texto": "for",
+    "ini": 26.8,
+    "fin": 26.94
+  },
+  {
+    "i": 82,
+    "texto": "a",
+    "ini": 26.94,
+    "fin": 27.1
+  },
+  {
+    "i": 83,
+    "texto": "long",
+    "ini": 27.1,
+    "fin": 27.24
+  },
+  {
+    "i": 84,
+    "texto": "second,",
+    "ini": 27.24,
+    "fin": 27.64
+  },
+  {
+    "i": 85,
+    "texto": "almost",
+    "ini": 28.0,
+    "fin": 28.3
+  },
+  {
+    "i": 86,
+    "texto": "smiling",
+    "ini": 28.3,
+    "fin": 28.8
+  },
+  {
+    "i": 87,
+    "texto": "and",
+    "ini": 28.8,
+    "fin": 29.16
+  },
+  {
+    "i": 88,
+    "texto": "shakes",
+    "ini": 29.16,
+    "fin": 29.42
+  },
+  {
+    "i": 89,
+    "texto": "his",
+    "ini": 29.42,
+    "fin": 29.68
+  },
+  {
+    "i": 90,
+    "texto": "head.",
+    "ini": 29.68,
+    "fin": 29.88
+  },
+  {
+    "i": 91,
+    "texto": "I",
+    "ini": 30.28,
+    "fin": 30.42
+  },
+  {
+    "i": 92,
+    "texto": "didn't",
+    "ini": 30.42,
+    "fin": 30.6
+  },
+  {
+    "i": 93,
+    "texto": "turn",
+    "ini": 30.6,
+    "fin": 30.82
+  },
+  {
+    "i": 94,
+    "texto": "it",
+    "ini": 30.82,
+    "fin": 30.94
+  },
+  {
+    "i": 95,
+    "texto": "off,",
+    "ini": 30.94,
+    "fin": 31.26
+  },
+  {
+    "i": 96,
+    "texto": "he",
+    "ini": 31.44,
+    "fin": 31.54
+  },
+  {
+    "i": 97,
+    "texto": "says.",
+    "ini": 31.54,
+    "fin": 31.8
+  },
+  {
+    "i": 98,
+    "texto": "I",
+    "ini": 32.34,
+    "fin": 32.48
+  },
+  {
+    "i": 99,
+    "texto": "just",
+    "ini": 32.48,
+    "fin": 32.66
+  },
+  {
+    "i": 100,
+    "texto": "stopped",
+    "ini": 32.66,
+    "fin": 32.94
+  },
+  {
+    "i": 101,
+    "texto": "feeding",
+    "ini": 32.94,
+    "fin": 33.24
+  },
+  {
+    "i": 102,
+    "texto": "it.",
+    "ini": 33.24,
+    "fin": 33.48
+  }
+]

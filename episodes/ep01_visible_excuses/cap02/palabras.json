@@ -1,0 +1,590 @@
+[
+  {
+    "i": 0,
+    "texto": "By",
+    "ini": 0.0,
+    "fin": 0.18
+  },
+  {
+    "i": 1,
+    "texto": "noon,",
+    "ini": 0.18,
+    "fin": 0.44
+  },
+  {
+    "i": 2,
+    "texto": "total",
+    "ini": 0.84,
+    "fin": 1.18
+  },
+  {
+    "i": 3,
+    "texto": "chaos",
+    "ini": 1.18,
+    "fin": 1.56
+  },
+  {
+    "i": 4,
+    "texto": "takes",
+    "ini": 1.56,
+    "fin": 1.92
+  },
+  {
+    "i": 5,
+    "texto": "over",
+    "ini": 1.92,
+    "fin": 2.16
+  },
+  {
+    "i": 6,
+    "texto": "the",
+    "ini": 2.16,
+    "fin": 2.32
+  },
+  {
+    "i": 7,
+    "texto": "office.",
+    "ini": 2.32,
+    "fin": 2.6
+  },
+  {
+    "i": 8,
+    "texto": "Nobody",
+    "ini": 3.32,
+    "fin": 3.5
+  },
+  {
+    "i": 9,
+    "texto": "can",
+    "ini": 3.5,
+    "fin": 3.74
+  },
+  {
+    "i": 10,
+    "texto": "fake",
+    "ini": 3.74,
+    "fin": 4.02
+  },
+  {
+    "i": 11,
+    "texto": "it",
+    "ini": 4.02,
+    "fin": 4.14
+  },
+  {
+    "i": 12,
+    "texto": "anymore.",
+    "ini": 4.14,
+    "fin": 4.46
+  },
+  {
+    "i": 13,
+    "texto": "Your",
+    "ini": 5.0,
+    "fin": 5.1
+  },
+  {
+    "i": 14,
+    "texto": "coworker",
+    "ini": 5.1,
+    "fin": 5.66
+  },
+  {
+    "i": 15,
+    "texto": "leans",
+    "ini": 5.66,
+    "fin": 5.94
+  },
+  {
+    "i": 16,
+    "texto": "against",
+    "ini": 5.94,
+    "fin": 6.18
+  },
+  {
+    "i": 17,
+    "texto": "the",
+    "ini": 6.18,
+    "fin": 6.44
+  },
+  {
+    "i": 18,
+    "texto": "coffee",
+    "ini": 6.44,
+    "fin": 6.68
+  },
+  {
+    "i": 19,
+    "texto": "machine,",
+    "ini": 6.68,
+    "fin": 7.14
+  },
+  {
+    "i": 20,
+    "texto": "sighing",
+    "ini": 7.46,
+    "fin": 7.92
+  },
+  {
+    "i": 21,
+    "texto": "about",
+    "ini": 7.92,
+    "fin": 8.1
+  },
+  {
+    "i": 22,
+    "texto": "how",
+    "ini": 8.1,
+    "fin": 8.3
+  },
+  {
+    "i": 23,
+    "texto": "completely",
+    "ini": 8.3,
+    "fin": 8.82
+  },
+  {
+    "i": 24,
+    "texto": "buried",
+    "ini": 8.82,
+    "fin": 9.3
+  },
+  {
+    "i": 25,
+    "texto": "he",
+    "ini": 9.3,
+    "fin": 9.58
+  },
+  {
+    "i": 26,
+    "texto": "is",
+    "ini": 9.58,
+    "fin": 9.72
+  },
+  {
+    "i": 27,
+    "texto": "in",
+    "ini": 9.72,
+    "fin": 9.86
+  },
+  {
+    "i": 28,
+    "texto": "deadlines,",
+    "ini": 9.86,
+    "fin": 10.22
+  },
+  {
+    "i": 29,
+    "texto": "while",
+    "ini": 10.76,
+    "fin": 10.94
+  },
+  {
+    "i": 30,
+    "texto": "giant",
+    "ini": 10.94,
+    "fin": 11.36
+  },
+  {
+    "i": 31,
+    "texto": "glowing",
+    "ini": 11.36,
+    "fin": 11.68
+  },
+  {
+    "i": 32,
+    "texto": "amber",
+    "ini": 11.68,
+    "fin": 12.12
+  },
+  {
+    "i": 33,
+    "texto": "letters",
+    "ini": 12.12,
+    "fin": 12.46
+  },
+  {
+    "i": 34,
+    "texto": "above",
+    "ini": 12.46,
+    "fin": 12.76
+  },
+  {
+    "i": 35,
+    "texto": "his",
+    "ini": 12.76,
+    "fin": 13.02
+  },
+  {
+    "i": 36,
+    "texto": "desk",
+    "ini": 13.02,
+    "fin": 13.36
+  },
+  {
+    "i": 37,
+    "texto": "quietly",
+    "ini": 13.36,
+    "fin": 13.92
+  },
+  {
+    "i": 38,
+    "texto": "pulse,",
+    "ini": 13.92,
+    "fin": 14.36
+  },
+  {
+    "i": 39,
+    "texto": "scrolled",
+    "ini": 14.84,
+    "fin": 15.34
+  },
+  {
+    "i": 40,
+    "texto": "four",
+    "ini": 15.34,
+    "fin": 15.56
+  },
+  {
+    "i": 41,
+    "texto": "hours.",
+    "ini": 15.56,
+    "fin": 15.94
+  },
+  {
+    "i": 42,
+    "texto": "Your",
+    "ini": 16.6,
+    "fin": 16.7
+  },
+  {
+    "i": 43,
+    "texto": "boss",
+    "ini": 16.7,
+    "fin": 16.96
+  },
+  {
+    "i": 44,
+    "texto": "gives",
+    "ini": 16.96,
+    "fin": 17.24
+  },
+  {
+    "i": 45,
+    "texto": "a",
+    "ini": 17.24,
+    "fin": 17.4
+  },
+  {
+    "i": 46,
+    "texto": "passionate",
+    "ini": 17.4,
+    "fin": 17.78
+  },
+  {
+    "i": 47,
+    "texto": "speech",
+    "ini": 17.78,
+    "fin": 18.22
+  },
+  {
+    "i": 48,
+    "texto": "about",
+    "ini": 18.22,
+    "fin": 18.64
+  },
+  {
+    "i": 49,
+    "texto": "trusting",
+    "ini": 18.64,
+    "fin": 19.14
+  },
+  {
+    "i": 50,
+    "texto": "the",
+    "ini": 19.14,
+    "fin": 19.38
+  },
+  {
+    "i": 51,
+    "texto": "team,",
+    "ini": 19.38,
+    "fin": 19.76
+  },
+  {
+    "i": 52,
+    "texto": "while",
+    "ini": 20.02,
+    "fin": 20.24
+  },
+  {
+    "i": 53,
+    "texto": "his",
+    "ini": 20.24,
+    "fin": 20.42
+  },
+  {
+    "i": 54,
+    "texto": "own",
+    "ini": 20.42,
+    "fin": 20.7
+  },
+  {
+    "i": 55,
+    "texto": "sign",
+    "ini": 20.7,
+    "fin": 21.0
+  },
+  {
+    "i": 56,
+    "texto": "flashes",
+    "ini": 21.0,
+    "fin": 21.5
+  },
+  {
+    "i": 57,
+    "texto": "terrified",
+    "ini": 21.5,
+    "fin": 22.36
+  },
+  {
+    "i": 58,
+    "texto": "of",
+    "ini": 22.36,
+    "fin": 22.8
+  },
+  {
+    "i": 59,
+    "texto": "losing",
+    "ini": 22.8,
+    "fin": 23.04
+  },
+  {
+    "i": 60,
+    "texto": "control.",
+    "ini": 23.04,
+    "fin": 23.58
+  },
+  {
+    "i": 61,
+    "texto": "People",
+    "ini": 24.08,
+    "fin": 24.28
+  },
+  {
+    "i": 62,
+    "texto": "duck",
+    "ini": 24.28,
+    "fin": 24.56
+  },
+  {
+    "i": 63,
+    "texto": "behind",
+    "ini": 24.56,
+    "fin": 24.86
+  },
+  {
+    "i": 64,
+    "texto": "umbrellas.",
+    "ini": 24.86,
+    "fin": 25.48
+  },
+  {
+    "i": 65,
+    "texto": "They",
+    "ini": 25.88,
+    "fin": 25.98
+  },
+  {
+    "i": 66,
+    "texto": "wear",
+    "ini": 25.98,
+    "fin": 26.16
+  },
+  {
+    "i": 67,
+    "texto": "oversized",
+    "ini": 26.16,
+    "fin": 26.72
+  },
+  {
+    "i": 68,
+    "texto": "cardboard",
+    "ini": 26.72,
+    "fin": 27.24
+  },
+  {
+    "i": 69,
+    "texto": "boxes",
+    "ini": 27.24,
+    "fin": 27.82
+  },
+  {
+    "i": 70,
+    "texto": "over",
+    "ini": 27.82,
+    "fin": 28.04
+  },
+  {
+    "i": 71,
+    "texto": "their",
+    "ini": 28.04,
+    "fin": 28.2
+  },
+  {
+    "i": 72,
+    "texto": "heads.",
+    "ini": 28.2,
+    "fin": 28.52
+  },
+  {
+    "i": 73,
+    "texto": "Half",
+    "ini": 29.04,
+    "fin": 29.26
+  },
+  {
+    "i": 74,
+    "texto": "the",
+    "ini": 29.26,
+    "fin": 29.44
+  },
+  {
+    "i": 75,
+    "texto": "building",
+    "ini": 29.44,
+    "fin": 29.64
+  },
+  {
+    "i": 76,
+    "texto": "pretends",
+    "ini": 29.64,
+    "fin": 30.1
+  },
+  {
+    "i": 77,
+    "texto": "to",
+    "ini": 30.1,
+    "fin": 30.32
+  },
+  {
+    "i": 78,
+    "texto": "lose",
+    "ini": 30.32,
+    "fin": 30.5
+  },
+  {
+    "i": 79,
+    "texto": "their",
+    "ini": 30.5,
+    "fin": 30.72
+  },
+  {
+    "i": 80,
+    "texto": "voice.",
+    "ini": 30.72,
+    "fin": 31.02
+  },
+  {
+    "i": 81,
+    "texto": "In",
+    "ini": 31.56,
+    "fin": 31.68
+  },
+  {
+    "i": 82,
+    "texto": "less",
+    "ini": 31.68,
+    "fin": 31.84
+  },
+  {
+    "i": 83,
+    "texto": "than",
+    "ini": 31.84,
+    "fin": 32.0
+  },
+  {
+    "i": 84,
+    "texto": "48",
+    "ini": 32.0,
+    "fin": 32.42
+  },
+  {
+    "i": 85,
+    "texto": "hours,",
+    "ini": 32.42,
+    "fin": 32.78
+  },
+  {
+    "i": 86,
+    "texto": "every",
+    "ini": 33.36,
+    "fin": 33.6
+  },
+  {
+    "i": 87,
+    "texto": "polite",
+    "ini": 33.6,
+    "fin": 34.04
+  },
+  {
+    "i": 88,
+    "texto": "social",
+    "ini": 34.04,
+    "fin": 34.36
+  },
+  {
+    "i": 89,
+    "texto": "lie",
+    "ini": 34.36,
+    "fin": 34.86
+  },
+  {
+    "i": 90,
+    "texto": "in",
+    "ini": 34.86,
+    "fin": 35.08
+  },
+  {
+    "i": 91,
+    "texto": "the",
+    "ini": 35.08,
+    "fin": 35.2
+  },
+  {
+    "i": 92,
+    "texto": "entire",
+    "ini": 35.2,
+    "fin": 35.64
+  },
+  {
+    "i": 93,
+    "texto": "city",
+    "ini": 35.64,
+    "fin": 36.1
+  },
+  {
+    "i": 94,
+    "texto": "collapses",
+    "ini": 36.1,
+    "fin": 37.0
+  },
+  {
+    "i": 95,
+    "texto": "into",
+    "ini": 37.0,
+    "fin": 37.44
+  },
+  {
+    "i": 96,
+    "texto": "awkward",
+    "ini": 37.44,
+    "fin": 37.88
+  },
+  {
+    "i": 97,
+    "texto": "silence.",
+    "ini": 37.88,
+    "fin": 38.4
+  }
+]

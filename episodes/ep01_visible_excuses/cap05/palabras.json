@@ -1,0 +1,938 @@
+[
+  {
+    "i": 0,
+    "texto": "That",
+    "ini": 0.0,
+    "fin": 0.2
+  },
+  {
+    "i": 1,
+    "texto": "night,",
+    "ini": 0.2,
+    "fin": 0.44
+  },
+  {
+    "i": 2,
+    "texto": "you",
+    "ini": 0.66,
+    "fin": 0.84
+  },
+  {
+    "i": 3,
+    "texto": "walk",
+    "ini": 0.84,
+    "fin": 1.06
+  },
+  {
+    "i": 4,
+    "texto": "back",
+    "ini": 1.06,
+    "fin": 1.36
+  },
+  {
+    "i": 5,
+    "texto": "into",
+    "ini": 1.36,
+    "fin": 1.58
+  },
+  {
+    "i": 6,
+    "texto": "your",
+    "ini": 1.58,
+    "fin": 1.72
+  },
+  {
+    "i": 7,
+    "texto": "quiet",
+    "ini": 1.72,
+    "fin": 2.02
+  },
+  {
+    "i": 8,
+    "texto": "bedroom.",
+    "ini": 2.02,
+    "fin": 2.44
+  },
+  {
+    "i": 9,
+    "texto": "The",
+    "ini": 2.9,
+    "fin": 3.02
+  },
+  {
+    "i": 10,
+    "texto": "glow",
+    "ini": 3.02,
+    "fin": 3.26
+  },
+  {
+    "i": 11,
+    "texto": "of",
+    "ini": 3.26,
+    "fin": 3.52
+  },
+  {
+    "i": 12,
+    "texto": "All",
+    "ini": 3.52,
+    "fin": 3.84
+  },
+  {
+    "i": 13,
+    "texto": "Start",
+    "ini": 3.84,
+    "fin": 4.1
+  },
+  {
+    "i": 14,
+    "texto": "Monday",
+    "ini": 4.1,
+    "fin": 4.52
+  },
+  {
+    "i": 15,
+    "texto": "still",
+    "ini": 4.52,
+    "fin": 5.14
+  },
+  {
+    "i": 16,
+    "texto": "paints",
+    "ini": 5.14,
+    "fin": 5.44
+  },
+  {
+    "i": 17,
+    "texto": "the",
+    "ini": 5.44,
+    "fin": 5.68
+  },
+  {
+    "i": 18,
+    "texto": "ceiling",
+    "ini": 5.68,
+    "fin": 5.9
+  },
+  {
+    "i": 19,
+    "texto": "red.",
+    "ini": 5.9,
+    "fin": 6.24
+  },
+  {
+    "i": 20,
+    "texto": "You",
+    "ini": 6.7,
+    "fin": 6.86
+  },
+  {
+    "i": 21,
+    "texto": "stare",
+    "ini": 6.86,
+    "fin": 7.1
+  },
+  {
+    "i": 22,
+    "texto": "at",
+    "ini": 7.1,
+    "fin": 7.3
+  },
+  {
+    "i": 23,
+    "texto": "it",
+    "ini": 7.3,
+    "fin": 7.4
+  },
+  {
+    "i": 24,
+    "texto": "for",
+    "ini": 7.4,
+    "fin": 7.52
+  },
+  {
+    "i": 25,
+    "texto": "10",
+    "ini": 7.52,
+    "fin": 7.86
+  },
+  {
+    "i": 26,
+    "texto": "full",
+    "ini": 7.86,
+    "fin": 8.12
+  },
+  {
+    "i": 27,
+    "texto": "seconds.",
+    "ini": 8.12,
+    "fin": 8.5
+  },
+  {
+    "i": 28,
+    "texto": "Usually,",
+    "ini": 9.08,
+    "fin": 9.44
+  },
+  {
+    "i": 29,
+    "texto": "this",
+    "ini": 9.74,
+    "fin": 9.9
+  },
+  {
+    "i": 30,
+    "texto": "is",
+    "ini": 9.9,
+    "fin": 10.02
+  },
+  {
+    "i": 31,
+    "texto": "where",
+    "ini": 10.02,
+    "fin": 10.14
+  },
+  {
+    "i": 32,
+    "texto": "you",
+    "ini": 10.14,
+    "fin": 10.26
+  },
+  {
+    "i": 33,
+    "texto": "grab",
+    "ini": 10.26,
+    "fin": 10.5
+  },
+  {
+    "i": 34,
+    "texto": "your",
+    "ini": 10.5,
+    "fin": 10.7
+  },
+  {
+    "i": 35,
+    "texto": "phone",
+    "ini": 10.7,
+    "fin": 11.04
+  },
+  {
+    "i": 36,
+    "texto": "and",
+    "ini": 11.04,
+    "fin": 11.32
+  },
+  {
+    "i": 37,
+    "texto": "numb",
+    "ini": 11.32,
+    "fin": 11.56
+  },
+  {
+    "i": 38,
+    "texto": "out",
+    "ini": 11.56,
+    "fin": 11.82
+  },
+  {
+    "i": 39,
+    "texto": "until",
+    "ini": 11.82,
+    "fin": 12.18
+  },
+  {
+    "i": 40,
+    "texto": "midnight,",
+    "ini": 12.18,
+    "fin": 12.46
+  },
+  {
+    "i": 41,
+    "texto": "not",
+    "ini": 12.92,
+    "fin": 13.14
+  },
+  {
+    "i": 42,
+    "texto": "tonight.",
+    "ini": 13.14,
+    "fin": 13.44
+  },
+  {
+    "i": 43,
+    "texto": "You",
+    "ini": 13.88,
+    "fin": 14.0
+  },
+  {
+    "i": 44,
+    "texto": "place",
+    "ini": 14.0,
+    "fin": 14.22
+  },
+  {
+    "i": 45,
+    "texto": "the",
+    "ini": 14.22,
+    "fin": 14.42
+  },
+  {
+    "i": 46,
+    "texto": "phone",
+    "ini": 14.42,
+    "fin": 14.7
+  },
+  {
+    "i": 47,
+    "texto": "face",
+    "ini": 14.7,
+    "fin": 15.0
+  },
+  {
+    "i": 48,
+    "texto": "down",
+    "ini": 15.0,
+    "fin": 15.3
+  },
+  {
+    "i": 49,
+    "texto": "across",
+    "ini": 15.3,
+    "fin": 15.56
+  },
+  {
+    "i": 50,
+    "texto": "the",
+    "ini": 15.56,
+    "fin": 15.88
+  },
+  {
+    "i": 51,
+    "texto": "room.",
+    "ini": 15.88,
+    "fin": 16.14
+  },
+  {
+    "i": 52,
+    "texto": "You",
+    "ini": 16.54,
+    "fin": 16.7
+  },
+  {
+    "i": 53,
+    "texto": "sit",
+    "ini": 16.7,
+    "fin": 16.9
+  },
+  {
+    "i": 54,
+    "texto": "at",
+    "ini": 16.9,
+    "fin": 17.0
+  },
+  {
+    "i": 55,
+    "texto": "the",
+    "ini": 17.0,
+    "fin": 17.1
+  },
+  {
+    "i": 56,
+    "texto": "desk,",
+    "ini": 17.1,
+    "fin": 17.44
+  },
+  {
+    "i": 57,
+    "texto": "you",
+    "ini": 17.84,
+    "fin": 18.02
+  },
+  {
+    "i": 58,
+    "texto": "turn",
+    "ini": 18.02,
+    "fin": 18.24
+  },
+  {
+    "i": 59,
+    "texto": "on",
+    "ini": 18.24,
+    "fin": 18.42
+  },
+  {
+    "i": 60,
+    "texto": "the",
+    "ini": 18.42,
+    "fin": 18.52
+  },
+  {
+    "i": 61,
+    "texto": "warm",
+    "ini": 18.52,
+    "fin": 18.74
+  },
+  {
+    "i": 62,
+    "texto": "lamp,",
+    "ini": 18.74,
+    "fin": 19.14
+  },
+  {
+    "i": 63,
+    "texto": "you",
+    "ini": 19.44,
+    "fin": 19.62
+  },
+  {
+    "i": 64,
+    "texto": "open",
+    "ini": 19.62,
+    "fin": 19.92
+  },
+  {
+    "i": 65,
+    "texto": "the",
+    "ini": 19.92,
+    "fin": 20.12
+  },
+  {
+    "i": 66,
+    "texto": "blank",
+    "ini": 20.12,
+    "fin": 20.3
+  },
+  {
+    "i": 67,
+    "texto": "notebook",
+    "ini": 20.3,
+    "fin": 20.7
+  },
+  {
+    "i": 68,
+    "texto": "and",
+    "ini": 20.7,
+    "fin": 21.14
+  },
+  {
+    "i": 69,
+    "texto": "write",
+    "ini": 21.14,
+    "fin": 21.34
+  },
+  {
+    "i": 70,
+    "texto": "just",
+    "ini": 21.34,
+    "fin": 21.6
+  },
+  {
+    "i": 71,
+    "texto": "one",
+    "ini": 21.6,
+    "fin": 22.0
+  },
+  {
+    "i": 72,
+    "texto": "ugly,",
+    "ini": 22.0,
+    "fin": 22.62
+  },
+  {
+    "i": 73,
+    "texto": "honest",
+    "ini": 22.8,
+    "fin": 23.2
+  },
+  {
+    "i": 74,
+    "texto": "line.",
+    "ini": 23.2,
+    "fin": 23.68
+  },
+  {
+    "i": 75,
+    "texto": "And",
+    "ini": 24.08,
+    "fin": 24.24
+  },
+  {
+    "i": 76,
+    "texto": "right",
+    "ini": 24.24,
+    "fin": 24.44
+  },
+  {
+    "i": 77,
+    "texto": "there,",
+    "ini": 24.44,
+    "fin": 24.8
+  },
+  {
+    "i": 78,
+    "texto": "without",
+    "ini": 25.08,
+    "fin": 25.34
+  },
+  {
+    "i": 79,
+    "texto": "a",
+    "ini": 25.34,
+    "fin": 25.52
+  },
+  {
+    "i": 80,
+    "texto": "trumpet,",
+    "ini": 25.52,
+    "fin": 25.82
+  },
+  {
+    "i": 81,
+    "texto": "without",
+    "ini": 25.82,
+    "fin": 26.46
+  },
+  {
+    "i": 82,
+    "texto": "magic,",
+    "ini": 26.46,
+    "fin": 27.04
+  },
+  {
+    "i": 83,
+    "texto": "without",
+    "ini": 27.48,
+    "fin": 27.76
+  },
+  {
+    "i": 84,
+    "texto": "waiting",
+    "ini": 27.76,
+    "fin": 28.08
+  },
+  {
+    "i": 85,
+    "texto": "for",
+    "ini": 28.08,
+    "fin": 28.3
+  },
+  {
+    "i": 86,
+    "texto": "Monday,",
+    "ini": 28.3,
+    "fin": 28.6
+  },
+  {
+    "i": 87,
+    "texto": "the",
+    "ini": 29.16,
+    "fin": 29.22
+  },
+  {
+    "i": 88,
+    "texto": "red",
+    "ini": 29.22,
+    "fin": 29.46
+  },
+  {
+    "i": 89,
+    "texto": "letters",
+    "ini": 29.46,
+    "fin": 29.74
+  },
+  {
+    "i": 90,
+    "texto": "flicker",
+    "ini": 29.74,
+    "fin": 30.24
+  },
+  {
+    "i": 91,
+    "texto": "once",
+    "ini": 30.24,
+    "fin": 30.52
+  },
+  {
+    "i": 92,
+    "texto": "and",
+    "ini": 30.52,
+    "fin": 30.96
+  },
+  {
+    "i": 93,
+    "texto": "dissolve",
+    "ini": 30.96,
+    "fin": 31.32
+  },
+  {
+    "i": 94,
+    "texto": "into",
+    "ini": 31.32,
+    "fin": 31.7
+  },
+  {
+    "i": 95,
+    "texto": "warm",
+    "ini": 31.7,
+    "fin": 32.16
+  },
+  {
+    "i": 96,
+    "texto": "golden",
+    "ini": 32.16,
+    "fin": 32.58
+  },
+  {
+    "i": 97,
+    "texto": "light.",
+    "ini": 32.58,
+    "fin": 32.98
+  },
+  {
+    "i": 98,
+    "texto": "Most",
+    "ini": 33.28,
+    "fin": 33.52
+  },
+  {
+    "i": 99,
+    "texto": "of",
+    "ini": 33.52,
+    "fin": 33.66
+  },
+  {
+    "i": 100,
+    "texto": "us",
+    "ini": 33.66,
+    "fin": 33.8
+  },
+  {
+    "i": 101,
+    "texto": "aren't",
+    "ini": 33.8,
+    "fin": 34.02
+  },
+  {
+    "i": 102,
+    "texto": "trapped",
+    "ini": 34.02,
+    "fin": 34.24
+  },
+  {
+    "i": 103,
+    "texto": "because",
+    "ini": 34.24,
+    "fin": 34.62
+  },
+  {
+    "i": 104,
+    "texto": "life",
+    "ini": 34.62,
+    "fin": 34.9
+  },
+  {
+    "i": 105,
+    "texto": "is",
+    "ini": 34.9,
+    "fin": 35.1
+  },
+  {
+    "i": 106,
+    "texto": "impossible.",
+    "ini": 35.1,
+    "fin": 35.56
+  },
+  {
+    "i": 107,
+    "texto": "We're",
+    "ini": 36.1,
+    "fin": 36.2
+  },
+  {
+    "i": 108,
+    "texto": "trapped",
+    "ini": 36.2,
+    "fin": 36.48
+  },
+  {
+    "i": 109,
+    "texto": "because",
+    "ini": 36.48,
+    "fin": 36.84
+  },
+  {
+    "i": 110,
+    "texto": "we",
+    "ini": 36.84,
+    "fin": 37.0
+  },
+  {
+    "i": 111,
+    "texto": "keep",
+    "ini": 37.0,
+    "fin": 37.22
+  },
+  {
+    "i": 112,
+    "texto": "protecting",
+    "ini": 37.22,
+    "fin": 37.68
+  },
+  {
+    "i": 113,
+    "texto": "a",
+    "ini": 37.68,
+    "fin": 37.88
+  },
+  {
+    "i": 114,
+    "texto": "story",
+    "ini": 37.88,
+    "fin": 38.22
+  },
+  {
+    "i": 115,
+    "texto": "that",
+    "ini": 38.22,
+    "fin": 38.42
+  },
+  {
+    "i": 116,
+    "texto": "sounds",
+    "ini": 38.42,
+    "fin": 38.72
+  },
+  {
+    "i": 117,
+    "texto": "safer",
+    "ini": 38.72,
+    "fin": 39.1
+  },
+  {
+    "i": 118,
+    "texto": "than",
+    "ini": 39.1,
+    "fin": 39.34
+  },
+  {
+    "i": 119,
+    "texto": "trying.",
+    "ini": 39.34,
+    "fin": 39.68
+  },
+  {
+    "i": 120,
+    "texto": "So",
+    "ini": 40.24,
+    "fin": 40.34
+  },
+  {
+    "i": 121,
+    "texto": "tell",
+    "ini": 40.34,
+    "fin": 40.54
+  },
+  {
+    "i": 122,
+    "texto": "me",
+    "ini": 40.54,
+    "fin": 40.68
+  },
+  {
+    "i": 123,
+    "texto": "honestly,",
+    "ini": 40.68,
+    "fin": 41.04
+  },
+  {
+    "i": 124,
+    "texto": "if",
+    "ini": 41.6,
+    "fin": 41.72
+  },
+  {
+    "i": 125,
+    "texto": "your",
+    "ini": 41.72,
+    "fin": 41.84
+  },
+  {
+    "i": 126,
+    "texto": "biggest",
+    "ini": 41.84,
+    "fin": 42.12
+  },
+  {
+    "i": 127,
+    "texto": "excuse",
+    "ini": 42.12,
+    "fin": 42.62
+  },
+  {
+    "i": 128,
+    "texto": "was",
+    "ini": 42.62,
+    "fin": 42.94
+  },
+  {
+    "i": 129,
+    "texto": "floating",
+    "ini": 42.94,
+    "fin": 43.26
+  },
+  {
+    "i": 130,
+    "texto": "above",
+    "ini": 43.26,
+    "fin": 43.54
+  },
+  {
+    "i": 131,
+    "texto": "your",
+    "ini": 43.54,
+    "fin": 43.74
+  },
+  {
+    "i": 132,
+    "texto": "head",
+    "ini": 43.74,
+    "fin": 43.98
+  },
+  {
+    "i": 133,
+    "texto": "right",
+    "ini": 43.98,
+    "fin": 44.14
+  },
+  {
+    "i": 134,
+    "texto": "now,",
+    "ini": 44.14,
+    "fin": 44.42
+  },
+  {
+    "i": 135,
+    "texto": "what",
+    "ini": 44.9,
+    "fin": 44.98
+  },
+  {
+    "i": 136,
+    "texto": "would",
+    "ini": 44.98,
+    "fin": 45.12
+  },
+  {
+    "i": 137,
+    "texto": "it",
+    "ini": 45.12,
+    "fin": 45.24
+  },
+  {
+    "i": 138,
+    "texto": "say?",
+    "ini": 45.24,
+    "fin": 45.52
+  },
+  {
+    "i": 139,
+    "texto": "Drop",
+    "ini": 45.98,
+    "fin": 46.16
+  },
+  {
+    "i": 140,
+    "texto": "it",
+    "ini": 46.16,
+    "fin": 46.32
+  },
+  {
+    "i": 141,
+    "texto": "in",
+    "ini": 46.32,
+    "fin": 46.42
+  },
+  {
+    "i": 142,
+    "texto": "the",
+    "ini": 46.42,
+    "fin": 46.5
+  },
+  {
+    "i": 143,
+    "texto": "comments",
+    "ini": 46.5,
+    "fin": 46.86
+  },
+  {
+    "i": 144,
+    "texto": "because",
+    "ini": 46.86,
+    "fin": 47.5
+  },
+  {
+    "i": 145,
+    "texto": "naming",
+    "ini": 47.5,
+    "fin": 47.86
+  },
+  {
+    "i": 146,
+    "texto": "it",
+    "ini": 47.86,
+    "fin": 48.04
+  },
+  {
+    "i": 147,
+    "texto": "out",
+    "ini": 48.04,
+    "fin": 48.16
+  },
+  {
+    "i": 148,
+    "texto": "loud",
+    "ini": 48.16,
+    "fin": 48.4
+  },
+  {
+    "i": 149,
+    "texto": "is",
+    "ini": 48.4,
+    "fin": 48.68
+  },
+  {
+    "i": 150,
+    "texto": "the",
+    "ini": 48.68,
+    "fin": 48.82
+  },
+  {
+    "i": 151,
+    "texto": "first",
+    "ini": 48.82,
+    "fin": 49.12
+  },
+  {
+    "i": 152,
+    "texto": "way",
+    "ini": 49.12,
+    "fin": 49.38
+  },
+  {
+    "i": 153,
+    "texto": "you",
+    "ini": 49.38,
+    "fin": 49.54
+  },
+  {
+    "i": 154,
+    "texto": "kill",
+    "ini": 49.54,
+    "fin": 49.82
+  },
+  {
+    "i": 155,
+    "texto": "it.",
+    "ini": 49.82,
+    "fin": 49.96
+  }
+]
