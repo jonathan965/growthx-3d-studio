@@ -1,0 +1,194 @@
+[
+  {
+    "i": 0,
+    "texto": "Everyone",
+    "ini": 0.0,
+    "fin": 0.34
+  },
+  {
+    "i": 1,
+    "texto": "waits",
+    "ini": 0.34,
+    "fin": 0.64
+  },
+  {
+    "i": 2,
+    "texto": "for",
+    "ini": 0.64,
+    "fin": 0.92
+  },
+  {
+    "i": 3,
+    "texto": "a",
+    "ini": 0.92,
+    "fin": 1.04
+  },
+  {
+    "i": 4,
+    "texto": "sign",
+    "ini": 1.04,
+    "fin": 1.4
+  },
+  {
+    "i": 5,
+    "texto": "to",
+    "ini": 1.4,
+    "fin": 1.7
+  },
+  {
+    "i": 6,
+    "texto": "change",
+    "ini": 1.7,
+    "fin": 1.98
+  },
+  {
+    "i": 7,
+    "texto": "their",
+    "ini": 1.98,
+    "fin": 2.24
+  },
+  {
+    "i": 8,
+    "texto": "life.",
+    "ini": 2.24,
+    "fin": 2.6
+  },
+  {
+    "i": 9,
+    "texto": "While",
+    "ini": 2.9,
+    "fin": 3.1
+  },
+  {
+    "i": 10,
+    "texto": "the",
+    "ini": 3.1,
+    "fin": 3.22
+  },
+  {
+    "i": 11,
+    "texto": "people",
+    "ini": 3.22,
+    "fin": 3.44
+  },
+  {
+    "i": 12,
+    "texto": "you",
+    "ini": 3.44,
+    "fin": 3.64
+  },
+  {
+    "i": 13,
+    "texto": "admire",
+    "ini": 3.64,
+    "fin": 4.0
+  },
+  {
+    "i": 14,
+    "texto": "already",
+    "ini": 4.0,
+    "fin": 4.54
+  },
+  {
+    "i": 15,
+    "texto": "walked",
+    "ini": 4.54,
+    "fin": 4.92
+  },
+  {
+    "i": 16,
+    "texto": "past",
+    "ini": 4.92,
+    "fin": 5.2
+  },
+  {
+    "i": 17,
+    "texto": "the",
+    "ini": 5.2,
+    "fin": 5.46
+  },
+  {
+    "i": 18,
+    "texto": "crowd",
+    "ini": 5.46,
+    "fin": 5.78
+  },
+  {
+    "i": 19,
+    "texto": "in",
+    "ini": 5.78,
+    "fin": 5.92
+  },
+  {
+    "i": 20,
+    "texto": "silence,",
+    "ini": 5.92,
+    "fin": 6.26
+  },
+  {
+    "i": 21,
+    "texto": "you",
+    "ini": 6.82,
+    "fin": 6.96
+  },
+  {
+    "i": 22,
+    "texto": "don't",
+    "ini": 6.96,
+    "fin": 7.16
+  },
+  {
+    "i": 23,
+    "texto": "need",
+    "ini": 7.16,
+    "fin": 7.32
+  },
+  {
+    "i": 24,
+    "texto": "more",
+    "ini": 7.32,
+    "fin": 7.52
+  },
+  {
+    "i": 25,
+    "texto": "motivation.",
+    "ini": 7.52,
+    "fin": 7.94
+  },
+  {
+    "i": 26,
+    "texto": "You",
+    "ini": 8.32,
+    "fin": 8.5
+  },
+  {
+    "i": 27,
+    "texto": "need",
+    "ini": 8.5,
+    "fin": 8.7
+  },
+  {
+    "i": 28,
+    "texto": "one",
+    "ini": 8.7,
+    "fin": 9.02
+  },
+  {
+    "i": 29,
+    "texto": "honest",
+    "ini": 9.02,
+    "fin": 9.62
+  },
+  {
+    "i": 30,
+    "texto": "hour",
+    "ini": 9.62,
+    "fin": 10.04
+  },
+  {
+    "i": 31,
+    "texto": "today.",
+    "ini": 10.04,
+    "fin": 10.38
+  }
+]

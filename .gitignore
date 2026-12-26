@@ -1,0 +1,17 @@
+*.mp4
+*.m4a
+*.wav
+*.mp3
+*.tmp
+renders/
+snapshots/
+fotos-banco/
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+.DS_Store
+examples/*/motor
+episodes/*/motor
